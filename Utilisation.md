@@ -1,0 +1,14 @@
+# Guide d'utilisation pour l'outil Calculateur de ressources pour dofus
+
+git clone https://github.com/Keldryn56/dofus-ressources-calculateur.git
+
+## Description:
+
+Cet outil permet de calculer la valeur totale des ressources en fonction de la quantité et du prix unitaire.
+Il contient également un fichier data-sample.json qui permet d'ajouter des ressources de test. 
+
+## Fonctionnalités: 
+
+- Import / Export des données en JSON (Uniquement les noms de ressources + prix unitaires)
+- Ajout / Suppression de ressource 
+- Modification du libellé au clic
