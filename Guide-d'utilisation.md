@@ -1,6 +1,6 @@
 # Guide d'utilisation pour l'outil Calculateur de ressources pour dofus
 
-git clone https://github.com/Keldryn56/dofus-ressources-calculateur.git
+**git clone https://github.com/Keldryn56/dofus-ressources-calculateur.git**
 ou téléchargement zip
 
 ## Description:
