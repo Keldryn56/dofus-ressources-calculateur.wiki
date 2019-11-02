@@ -6,7 +6,7 @@ ou téléchargement zip
 ## Description:
 
 Cet outil permet de calculer la valeur totale des ressources en fonction de la quantité et du prix unitaire.
-Il contient également un fichier data-sample.json qui permet d'ajouter des ressources de test. 
+Il contient également un jeu de données appelé data-sample.json qui permet contient des valeurs d'exemples. 
 
 ## Fonctionnalités: 
 
